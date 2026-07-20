@@ -1,0 +1,78 @@
+name: oxygene
+description: "Oxygène — Rituel matinal. Sagesse. Habitudes. Corps."
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: ^3.12.2
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  # State management
+  flutter_riverpod: ^2.6.1
+  riverpod_annotation: ^2.6.1
+
+  # Navigation
+  go_router: ^14.8.1
+
+  # Models / serialization
+  freezed_annotation: ^2.4.4
+  json_annotation: ^4.9.0
+
+  # Local database — offline-first (drift / SQLite)
+  drift: ^2.21.0
+  sqlite3_flutter_libs: ^0.5.24
+  path_provider: ^2.1.5
+  path: ^1.9.0
+
+  # Secure storage
+  flutter_secure_storage: ^9.2.4
+
+  # Network image caching (offline after first load)
+  cached_network_image: ^3.4.1
+
+  # Connectivity detection
+  connectivity_plus: ^6.1.4
+
+  # AI — optional, online only
+  google_generative_ai: ^0.4.6
+
+  # Notifications
+  flutter_local_notifications: ^19.4.0
+
+  # Charts
+  fl_chart: ^0.69.0
+
+  # Share / export
+  share_plus: ^10.1.4
+
+  # Animations
+  lottie: ^3.3.1
+
+  # Skeleton loading
+  shimmer: ^3.0.0
+
+  # Utilities
+  intl: ^0.19.0
+  logger: ^2.5.0
+  uuid: ^4.5.1
+  collection: ^1.18.0
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^6.0.0
+  build_runner: ^2.4.15
+  freezed: ^2.5.8
+  json_serializable: ^6.9.0
+  drift_dev: ^2.21.0
+  # custom_lint and riverpod_lint removed — incompatible with analyzer 7.x pulled by drift_dev
+
+flutter:
+  uses-material-design: true
+
+  assets:
+    - assets/data/quotes.json
+    - assets/data/workout_programs.json
